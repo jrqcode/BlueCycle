@@ -1,0 +1,71 @@
+<!-- @dsCard group="Components" name="Buttons" subtitle="Primary · Secondary · Ghost · Amber · sizes & states" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueCycle — Buttons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/ds.css">
+<style>
+  .doc { padding: clamp(28px,4vw,56px); }
+  .head { max-width: 620px; margin-bottom: var(--bc-7); }
+  .head .bc-eyebrow { margin-bottom: var(--bc-3); }
+  .rows { display:grid; gap: var(--bc-6); }
+  .row { display:grid; grid-template-columns: 140px 1fr; gap: var(--bc-5); align-items:center; padding-bottom: var(--bc-5); border-bottom:1px solid var(--bc-border); }
+  .row:last-child { border-bottom:none; }
+  .row .k { font-family:var(--bc-font-mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--bc-text-muted); }
+  .set { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .on-ink { background:var(--bc-ink); border-radius:var(--bc-r); padding:18px 20px; }
+  .arw { display:inline-block; }
+  @media (max-width:640px){ .row{ grid-template-columns:1fr; gap:12px;} }
+</style>
+</head>
+<body class="bc">
+<div class="doc">
+  <div class="head">
+    <span class="bc-eyebrow">Components / Buttons</span>
+    <h2 class="bc-h2">Pill buttons, echoing the ring</h2>
+    <p class="bc-lead bc-muted" style="margin-top:12px;">Fully rounded to rhyme with the logo mark. Primary indigo carries every main action; the arrow nudges forward on hover.</p>
+  </div>
+  <div class="rows">
+    <div class="row"><span class="k">Hierarchy</span>
+      <div class="set">
+        <a class="bc-btn" href="#">Explore our technologies <span class="bc-arw arw">→</span></a>
+        <a class="bc-btn bc-btn--secondary" href="#">Learn more</a>
+        <a class="bc-btn bc-btn--ghost" href="#">Contact us <span class="bc-arw arw">→</span></a>
+      </div>
+    </div>
+    <div class="row"><span class="k">Value / amber</span>
+      <div class="set">
+        <a class="bc-btn bc-btn--amber" href="#">Explore HTL-360™ <span class="bc-arw arw">→</span></a>
+        <span class="bc-sm bc-muted">Amber is reserved for transform / value content only (HTL-360™, biocrude, resource recovery). The recurring “Get started” CTA is always indigo — never amber.</span>
+      </div>
+    </div>
+    <div class="row"><span class="k">Sizes</span>
+      <div class="set">
+        <a class="bc-btn bc-btn--lg" href="#">Large</a>
+        <a class="bc-btn" href="#">Default</a>
+        <a class="bc-btn bc-btn--sm" href="#">Small</a>
+      </div>
+    </div>
+    <div class="row"><span class="k">On dark</span>
+      <div class="set on-ink">
+        <a class="bc-btn bc-btn--invert" href="#">Get started</a>
+        <a class="bc-btn bc-btn--secondary" href="#" style="--bc-line:rgba(255,255,255,.25); color:#fff;">Our story</a>
+      </div>
+    </div>
+    <div class="row"><span class="k">States</span>
+      <div class="set">
+        <a class="bc-btn" href="#">Default</a>
+        <a class="bc-btn" href="#" style="background:var(--bc-indigo-600); transform:translateY(-1px); box-shadow:var(--bc-shadow-lift);">Hover</a>
+        <a class="bc-btn" href="#" style="outline:3px solid var(--bc-focus); outline-offset:2px;">Focus</a>
+        <a class="bc-btn" style="opacity:.45; pointer-events:none;">Disabled</a>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

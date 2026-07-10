@@ -1,0 +1,90 @@
+<!-- @dsCard group="Components" name="Technology cards" subtitle="One per technology — tag, outcomes, image" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueCycle — Technology cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/ds.css">
+<style>
+  .doc { padding: clamp(28px,4vw,56px); }
+  .head { max-width: 620px; margin-bottom: var(--bc-6); }
+  .head .bc-eyebrow { margin-bottom: var(--bc-3); }
+  .grid { display:grid; grid-template-columns: repeat(3,1fr); gap: var(--bc-5); }
+  .tc { display:flex; flex-direction:column; }
+  .tc__media { position:relative; aspect-ratio: 16/10; overflow:hidden; }
+  .tc__media img { width:100%; height:100%; object-fit:cover; display:block; }
+  .tc__stage { position:absolute; top:12px; left:12px; }
+  .tc .bc-card__body { display:flex; flex-direction:column; gap:12px; flex:1; padding: var(--bc-5); }
+  .tc h3 { font-size:1.25rem; }
+  .tc .out { list-style:none; margin:0; padding:0; display:grid; gap:8px; }
+  .tc .out li { display:flex; gap:9px; font-size:14px; color:var(--bc-text-muted); line-height:1.4; }
+  .tc .out svg { flex:none; margin-top:2px; }
+  .tc .foot { margin-top:auto; padding-top:6px; }
+  @media (max-width:900px){ .grid{ grid-template-columns:1fr; max-width:420px; } }
+</style>
+</head>
+<body class="bc">
+<div class="doc">
+  <div class="head">
+    <span class="bc-eyebrow">Components / Technology card</span>
+    <h2 class="bc-h2">The workhorse card</h2>
+    <p class="bc-lead bc-muted" style="margin-top:12px;">A stage tag colors each card by where it sits in the loop. Outcomes are checked, not bulleted — every card ends with a single forward link.</p>
+  </div>
+  <div class="grid">
+
+    <article class="bc-card tc">
+      <div class="tc__media">
+        <img src="../assets/photos/upstream-capture-wetland.webp" alt="Aerial view of a winding vegetated wetland channel intercepting nutrient-rich water">
+        <span class="bc-tag bc-tag--prevent tc__stage"><span class="bc-dot"></span>01 · Prevent</span>
+      </div>
+      <div class="bc-card__body">
+        <h3 class="bc-h3">HAB-PREVENT™</h3>
+        <p class="bc-sm bc-muted" style="margin:0;">Upstream nutrient interception — cultivating beneficial algae to capture dissolved N &amp; P before blooms form.</p>
+        <ul class="out">
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="#E4F0FB"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#0B5C86" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Removes dissolved nutrients upstream</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="#E4F0FB"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#0B5C86" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Lowers downstream bloom risk</li>
+        </ul>
+        <div class="foot"><a class="bc-link" href="#">Learn more</a></div>
+      </div>
+    </article>
+
+    <article class="bc-card tc">
+      <div class="tc__media">
+        <img src="../assets/photos/harvester-aerial.webp" alt="Aerial view of an HFT algae harvesting system beside a bloom-covered waterway">
+        <span class="bc-tag bc-tag--mitigate tc__stage"><span class="bc-dot"></span>02 · Mitigate</span>
+      </div>
+      <div class="bc-card__body">
+        <h3 class="bc-h3">Algae Harvesting — HFT™</h3>
+        <p class="bc-sm bc-muted" style="margin:0;">Hydronucleation Flotation Technology physically removes algae, nutrients, carbon, and cyanotoxins from impacted water.</p>
+        <ul class="out">
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="#E7ECF7"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#1E22AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Captures harmful biomass</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="#E7ECF7"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#1E22AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Restores recreational value</li>
+        </ul>
+        <div class="foot"><a class="bc-link" href="#">Learn more</a></div>
+      </div>
+    </article>
+
+    <article class="bc-card tc">
+      <div class="tc__media">
+        <img src="../assets/photos/biocrude-funnels-facility.webp" alt="Glass separatory funnels holding amber biocrude oil inside an HTL-360 facility">
+        <span class="bc-tag bc-tag--transform tc__stage"><span class="bc-dot"></span>03 · Transform</span>
+      </div>
+      <div class="bc-card__body">
+        <h3 class="bc-h3">HTL-360™</h3>
+        <p class="bc-sm bc-muted" style="margin:0;">Hydrothermal liquefaction turns algae, biosolids, and organic waste into renewable biocrude and recovered nutrients.</p>
+        <ul class="out">
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="#FBF0DC"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#A96C10" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Creates renewable fuel</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="#FBF0DC"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#A96C10" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Recovers valuable nutrients</li>
+        </ul>
+        <div class="foot"><a class="bc-link" href="#">Learn more</a></div>
+      </div>
+    </article>
+
+  </div>
+</div>
+</body>
+</html>

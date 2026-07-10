@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Vercel
+.vercel/
+
+# Playwright scratch output
+**/.playwright-cli/
+
+# Node
+node_modules/

@@ -1,0 +1,103 @@
+<!-- @dsCard group="Signature" name="The Cycle" subtitle="Orbital diagram — Prevent · Mitigate · Transform" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueCycle — The Cycle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/ds.css">
+<style>
+  .stage { position: relative; background: var(--bc-ink); color: #fff; padding: clamp(28px,4vw,56px); overflow: hidden; }
+  .stage .bc-rings { --rx: 88%; --ry: 12%; opacity: .5; }
+  .inner { position: relative; max-width: 1060px; margin-inline: auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(24px,4vw,56px); align-items: center; }
+  .lede { max-width: 400px; }
+  .lede .bc-eyebrow { color: var(--bc-aqua); margin-bottom: 16px; }
+  .lede h2 { color:#fff; font-size: clamp(1.9rem,3vw,2.6rem); }
+  .lede p { color: #B9C0E4; margin-top: 14px; }
+  .legend { display:grid; gap:10px; margin-top: 26px; }
+  .lg { display:flex; align-items:center; gap:12px; font-family:var(--bc-font-mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#C9CFEC; }
+  .lg i { width:11px; height:11px; border-radius:999px; flex:none; }
+
+  /* orbit */
+  .orbit { position: relative; width: 100%; max-width: 460px; aspect-ratio: 1; margin-inline: auto; }
+  .orbit svg { position:absolute; inset:0; width:100%; height:100%; }
+  .flow { stroke-dasharray: 6 10; stroke-linecap: round; animation: bc-flow 3.6s linear infinite; }
+  @keyframes bc-flow { to { stroke-dashoffset: -160; } }
+  .spin { transform-origin: 50% 50%; animation: bc-spin 46s linear infinite; }
+  @keyframes bc-spin { to { transform: rotate(360deg); } }
+
+  .node { position: absolute; transform: translate(-50%,-50%); width: 168px; background: var(--bc-ink-soft); border:1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 14px 15px; box-shadow: 0 12px 34px rgba(0,0,0,.4); }
+  .node .st { font-family:var(--bc-font-mono); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:#8E96C4; display:flex; align-items:center; gap:7px; }
+  .node .st i { width:8px; height:8px; border-radius:999px; }
+  .node .nm { font-family:var(--bc-font-display); font-weight:700; font-size:15px; margin-top:6px; letter-spacing:-.01em; }
+  .node .ds { font-size:11.5px; color:#AEB5DC; margin-top:3px; line-height:1.4; }
+  .node--prevent   { top: 6%;  left: 50%; }
+  .node--mitigate  { top: 82%; left: 90%; }
+  .node--transform { top: 82%; left: 10%; }
+  .core { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:112px; height:112px; border-radius:999px; background: radial-gradient(circle at 40% 35%, #2E33C9, #14166B); display:grid; place-items:center; text-align:center; box-shadow: 0 0 0 8px rgba(46,51,201,.14), 0 0 44px rgba(35,196,224,.35); }
+  .core b { font-family:var(--bc-font-wide); font-weight:800; font-size:13px; line-height:1.05; letter-spacing:-.01em; }
+  .core span { display:block; font-family:var(--bc-font-mono); font-size:8.5px; letter-spacing:.18em; color:var(--bc-aqua); margin-top:4px; }
+  @media (max-width: 880px){ .inner{ grid-template-columns:1fr; } .orbit{ max-width: 380px; margin-top: 56px; margin-bottom: 20px; } }
+  /* keep the side nodes inside the viewport on phones */
+  @media (max-width: 560px){
+    .node { width: clamp(118px, 40vw, 150px); padding: 11px 12px; }
+    .node .st { font-size: 10px; letter-spacing: .1em; }
+    .node .nm { font-size: 13.5px; }
+    .node .ds { font-size: 10.5px; }
+    .node--mitigate  { left: 82%; }
+    .node--transform { left: 18%; }
+    .core { width: 94px; height: 94px; }
+    .core b { font-size: 11.5px; }
+  }
+</style>
+</head>
+<body class="bc">
+<div class="stage">
+  <div class="bc-rings"></div>
+  <div class="inner">
+    <div class="lede">
+      <span class="bc-eyebrow bc-eyebrow--invert">The BlueCycle Economy™</span>
+      <h2 class="bc-h2">Three technologies. One loop.</h2>
+      <p class="bc-lead">Each stage is powerful on its own. Together they close the loop — intercepting nutrients upstream, removing what's already there, and transforming the waste into renewable value.</p>
+      <div class="legend">
+        <div class="lg"><i style="background:var(--bc-aqua)"></i>Prevent — upstream capture</div>
+        <div class="lg"><i style="background:#6E74E8"></i>Mitigate — physical removal</div>
+        <div class="lg"><i style="background:var(--bc-amber)"></i>Transform — waste to energy</div>
+      </div>
+    </div>
+
+    <div class="orbit" role="img" aria-label="Circular diagram: Prevent, Mitigate and Transform orbit the BlueCycle Economy">
+      <svg viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <circle cx="200" cy="200" r="150" stroke="rgba(255,255,255,.10)" stroke-width="1.5"/>
+        <g class="spin">
+          <circle cx="200" cy="200" r="150" stroke="var(--bc-aqua)" stroke-width="2" class="flow" opacity=".55"/>
+        </g>
+        <!-- directional ticks -->
+        <circle cx="200" cy="50"  r="4" fill="var(--bc-aqua)"/>
+        <circle cx="330" cy="275" r="4" fill="#6E74E8"/>
+        <circle cx="70"  cy="275" r="4" fill="var(--bc-amber)"/>
+      </svg>
+      <div class="core"><div><b>BlueCycle<br>Economy</b><span>CLOSED LOOP</span></div></div>
+      <div class="node node--prevent">
+        <div class="st"><i style="background:var(--bc-aqua)"></i>01 · Prevent</div>
+        <div class="nm">HAB-PREVENT™</div>
+        <div class="ds">Intercept dissolved N &amp; P at the source.</div>
+      </div>
+      <div class="node node--mitigate">
+        <div class="st"><i style="background:#6E74E8"></i>02 · Mitigate</div>
+        <div class="nm">Algae Harvesting — HFT™</div>
+        <div class="ds">Physically remove algae, toxins, nutrients.</div>
+      </div>
+      <div class="node node--transform">
+        <div class="st"><i style="background:var(--bc-amber)"></i>03 · Transform</div>
+        <div class="nm">HTL-360™</div>
+        <div class="ds">Convert biomass into biocrude &amp; fertilizer.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,354 @@
+/* ============================================================
+   BlueCycle Technologies — Design System
+   Core tokens + primitives. Every value here is deliberate.
+   Palette is drawn from BlueCycle's own materials:
+   indigo brand, clean treated water (aqua), biocrude (amber).
+   ============================================================ */
+
+/* Fonts load via <link> in each page's <head> (preconnect + stylesheet),
+   not @import — @import blocks CSS parsing and delays first paint:
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+*/
+
+:root {
+  /* ---- Brand & palette ---- */
+  --bc-indigo:      #1E22AA;   /* brand primary — the logo */
+  --bc-indigo-600:  #2E33C9;   /* hover / lift */
+  --bc-indigo-deep: #14166B;   /* pressed / depth */
+  --bc-ink:         #0A0D2B;   /* dark ground, headings */
+  --bc-ink-soft:    #171B45;   /* raised surface on dark */
+  --bc-aqua:        #23C4E0;   /* clean, treated water */
+  --bc-aqua-deep:   #0B7E96;   /* aqua that passes AA on light */
+  --bc-amber:       #E9A23B;   /* biocrude — energy & value */
+  --bc-amber-deep:  #A96C10;   /* amber that passes AA on light */
+  --bc-paper:       #F4F6FB;   /* page ground, cool white */
+  --bc-mist:        #E7ECF7;   /* subtle raised surface */
+  --bc-line:        #D3DBEC;   /* hairline */
+  --bc-white:       #FFFFFF;
+  --bc-slate:       #454C70;   /* muted body text (AA on paper) */
+
+  /* ---- Semantic ---- */
+  --bc-bg:          var(--bc-paper);
+  --bc-surface:     var(--bc-white);
+  --bc-surface-2:   var(--bc-mist);
+  --bc-text:        var(--bc-ink);
+  --bc-text-muted:  var(--bc-slate);
+  --bc-text-invert: var(--bc-white);
+  --bc-border:      var(--bc-line);
+  --bc-brand:       var(--bc-indigo);
+  --bc-focus:       var(--bc-aqua);
+
+  /* ---- Type ---- */
+  --bc-font-display: 'Archivo', system-ui, sans-serif;
+  --bc-font-wide:    'Archivo Expanded', 'Archivo', system-ui, sans-serif;
+  --bc-font-body:    'IBM Plex Sans', system-ui, sans-serif;
+  --bc-font-mono:    'IBM Plex Mono', ui-monospace, monospace;
+
+  --bc-fs-display:  clamp(3rem, 7vw, 6rem);
+  --bc-fs-h1:       clamp(2.25rem, 4.5vw, 3.5rem);
+  --bc-fs-h2:       clamp(1.75rem, 3vw, 2.5rem);
+  --bc-fs-h3:       1.5rem;
+  --bc-fs-h4:       1.25rem;
+  --bc-fs-lead:     1.175rem;
+  --bc-fs-body:     1rem;
+  --bc-fs-sm:       0.875rem;
+  --bc-fs-label:    0.75rem;
+
+  --bc-lh-tight:    1.04;
+  --bc-lh-snug:     1.2;
+  --bc-lh-body:     1.62;
+
+  /* ---- Space (4px base) ---- */
+  --bc-1: 4px;  --bc-2: 8px;  --bc-3: 12px; --bc-4: 16px;
+  --bc-5: 24px; --bc-6: 32px; --bc-7: 48px; --bc-8: 64px;
+  --bc-9: 96px; --bc-10: 128px;
+
+  /* ---- Radius — pill echoes the ring mark ---- */
+  --bc-r-sm:   6px;
+  --bc-r:      12px;
+  --bc-r-lg:   20px;
+  --bc-r-pill: 999px;
+
+  /* ---- Elevation (blue-tinted) ---- */
+  --bc-shadow-1: 0 1px 2px rgba(10,13,43,.05), 0 2px 6px rgba(10,13,43,.05);
+  --bc-shadow-2: 0 2px 4px rgba(10,13,43,.05), 0 12px 32px rgba(10,13,43,.09);
+  --bc-shadow-lift: 0 8px 20px rgba(30,34,170,.16);
+
+  /* ---- Motion ---- */
+  --bc-ease: cubic-bezier(.22,.61,.36,1);
+  --bc-ease-in-out: cubic-bezier(.65,.05,.36,1);
+  --bc-dur-1: .16s;
+  --bc-dur-2: .28s;
+  --bc-dur-3: .5s;
+
+  --bc-maxw: 1180px;
+}
+
+/* ============================================================
+   Base
+   ============================================================ */
+* { box-sizing: border-box; }
+.bc, .bc * { box-sizing: border-box; }
+
+.bc {
+  font-family: var(--bc-font-body);
+  font-size: var(--bc-fs-body);
+  line-height: var(--bc-lh-body);
+  color: var(--bc-text);
+  background: var(--bc-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---- Headings ---- */
+.bc h1, .bc h2, .bc h3, .bc h4,
+.bc-display, .bc-h1, .bc-h2, .bc-h3, .bc-h4 {
+  font-family: var(--bc-font-display);
+  font-weight: 700;
+  line-height: var(--bc-lh-snug);
+  letter-spacing: -0.02em;
+  color: var(--bc-text);
+  margin: 0;
+}
+.bc-display {
+  font-family: var(--bc-font-wide);
+  font-weight: 800;
+  font-size: var(--bc-fs-display);
+  line-height: var(--bc-lh-tight);
+  letter-spacing: -0.035em;
+}
+.bc-h1 { font-size: var(--bc-fs-h1); letter-spacing: -0.03em; }
+.bc-h2 { font-size: var(--bc-fs-h2); }
+.bc-h3 { font-size: var(--bc-fs-h3); font-weight: 600; }
+.bc-h4 { font-size: var(--bc-fs-h4); font-weight: 600; letter-spacing: -0.01em; }
+
+.bc-lead { font-size: var(--bc-fs-lead); line-height: 1.5; color: var(--bc-text); }
+.bc-muted { color: var(--bc-text-muted); }
+.bc-body { font-size: var(--bc-fs-body); line-height: var(--bc-lh-body); }
+.bc-sm { font-size: var(--bc-fs-sm); }
+
+/* ---- Eyebrow / label — mono, the "measurement" voice ---- */
+.bc-eyebrow {
+  font-family: var(--bc-font-mono);
+  font-size: var(--bc-fs-label);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bc-indigo);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bc-2);
+}
+/* arc tick that precedes an eyebrow — a fragment of the ring */
+.bc-eyebrow::before {
+  content: "";
+  width: 18px; height: 18px;
+  border: 2px solid var(--bc-aqua);
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+  border-radius: 999px;
+  transform: rotate(45deg);
+  flex: none;
+}
+.bc-eyebrow--plain::before { display: none; }
+.bc-eyebrow--invert { color: var(--bc-aqua); }
+
+/* ============================================================
+   Buttons — pill, echoing the ring
+   ============================================================ */
+.bc-btn {
+  --_bg: var(--bc-indigo);
+  --_fg: var(--bc-white);
+  font-family: var(--bc-font-body);
+  font-size: var(--bc-fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--bc-2);
+  padding: 14px 26px;
+  border-radius: var(--bc-r-pill);
+  border: 1.5px solid transparent;
+  background: var(--_bg);
+  color: var(--_fg);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform var(--bc-dur-1) var(--bc-ease),
+              box-shadow var(--bc-dur-2) var(--bc-ease),
+              background var(--bc-dur-1) var(--bc-ease);
+}
+.bc-btn:hover { background: var(--bc-indigo-600); transform: translateY(-1px); box-shadow: var(--bc-shadow-lift); }
+.bc-btn:active { transform: translateY(0); background: var(--bc-indigo-deep); }
+.bc-btn:focus-visible { outline: 3px solid var(--bc-focus); outline-offset: 2px; }
+
+.bc-btn--secondary {
+  --_bg: transparent; --_fg: var(--bc-indigo);
+  border-color: var(--bc-line);
+}
+.bc-btn--secondary:hover { background: var(--bc-mist); border-color: var(--bc-indigo); box-shadow: none; }
+.bc-btn--secondary:active { background: var(--bc-mist); }
+
+.bc-btn--ghost { --_bg: transparent; --_fg: var(--bc-indigo); border-color: transparent; padding-inline: 12px; }
+.bc-btn--ghost:hover { background: var(--bc-mist); box-shadow: none; }
+
+/* Amber is reserved for transform/value content (HTL-360, biocrude,
+   resource recovery) — never the recurring "Get started" CTA, which is
+   always indigo (.bc-btn), or .bc-btn--invert on dark surfaces. */
+.bc-btn--amber { --_bg: var(--bc-amber); --_fg: var(--bc-ink); }
+.bc-btn--amber:hover { background: #F1B057; }
+
+.bc-btn--invert { --_bg: var(--bc-white); --_fg: var(--bc-indigo); }
+.bc-btn--invert:hover { background: var(--bc-mist); }
+
+.bc-btn--lg { font-size: var(--bc-fs-body); padding: 17px 32px; }
+.bc-btn--sm { font-size: var(--bc-fs-label); padding: 10px 18px; }
+
+/* arrow that nudges on hover */
+.bc-btn .bc-arw { transition: transform var(--bc-dur-1) var(--bc-ease); }
+.bc-btn:hover .bc-arw { transform: translateX(3px); }
+
+/* ---- Text link ---- */
+.bc-link {
+  color: var(--bc-indigo);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--bc-aqua);
+  padding-bottom: 1px;
+  transition: color var(--bc-dur-1) var(--bc-ease), border-color var(--bc-dur-1) var(--bc-ease);
+}
+.bc-link:hover { color: var(--bc-indigo-600); border-color: var(--bc-indigo); }
+
+/* ============================================================
+   Tags / badges
+   ============================================================ */
+.bc-tag {
+  font-family: var(--bc-font-mono);
+  font-size: var(--bc-fs-label);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px 4px;
+  border-radius: var(--bc-r-pill);
+  background: var(--bc-mist);
+  color: var(--bc-indigo);
+  border: 1px solid var(--bc-line);
+}
+.bc-tag--prevent   { background: #E4F0FB; color: #0B5C86; border-color: #C4E1F4; }
+.bc-tag--mitigate  { background: #E7ECF7; color: var(--bc-indigo); border-color: #CBD5EE; }
+.bc-tag--transform { background: #FBF0DC; color: var(--bc-amber-deep); border-color: #F0DCB0; }
+.bc-tag .bc-dot { width: 6px; height: 6px; border-radius: 999px; background: currentColor; }
+
+/* ============================================================
+   Cards
+   ============================================================ */
+.bc-card {
+  background: var(--bc-surface);
+  border: 1px solid var(--bc-border);
+  border-radius: var(--bc-r-lg);
+  box-shadow: var(--bc-shadow-1);
+  overflow: hidden;
+}
+.bc-card__body { padding: var(--bc-6); }
+
+/* ============================================================
+   Surfaces / layout helpers used across previews
+   ============================================================ */
+.bc-panel {
+  background: var(--bc-bg);
+  padding: var(--bc-8) var(--bc-6);
+}
+.bc-panel--ink { background: var(--bc-ink); color: var(--bc-text-invert); }
+.bc-panel--ink .bc-h1, .bc-panel--ink .bc-h2, .bc-panel--ink .bc-display,
+.bc-panel--ink h1, .bc-panel--ink h2, .bc-panel--ink h3 { color: var(--bc-white); }
+.bc-wrap { max-width: var(--bc-maxw); margin-inline: auto; }
+
+/* ---- Concentric ring texture — the signature swirl, as CSS ---- */
+.bc-rings {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at var(--rx,80%) var(--ry,30%),
+      transparent 0 62px,
+      rgba(35,196,224,.10) 62px 64px,
+      transparent 64px 118px,
+      rgba(35,196,224,.08) 118px 120px,
+      transparent 120px 190px,
+      rgba(35,196,224,.06) 190px 192px,
+      transparent 192px);
+}
+
+/* ============================================================
+   Feature row — alternating image + text.
+   The backbone of the technology pages: media on one side,
+   eyebrow + heading + copy + checked outcomes on the other.
+   Add .bc-frow--flip to put the image on the right; on mobile
+   every row stacks media-first regardless of direction.
+   ============================================================ */
+.bc-frow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+}
+.bc-frow + .bc-frow { margin-top: clamp(48px, 8vw, 112px); }
+
+.bc-frow__media {
+  position: relative;
+  border-radius: var(--bc-r-lg);
+  overflow: hidden;
+  box-shadow: var(--bc-shadow-2);
+}
+.bc-frow__media img,
+.bc-frow__media video {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+.bc-frow__media .bc-tag { position: absolute; top: 14px; left: 14px; }
+
+.bc-frow--flip .bc-frow__media { order: 2; }
+
+.bc-frow__body .bc-eyebrow { margin-bottom: var(--bc-3); }
+.bc-frow__body .bc-h2,
+.bc-frow__body .bc-h3 { max-width: 18ch; }
+.bc-frow__body p { color: var(--bc-text-muted); margin: var(--bc-4) 0 0; }
+
+.bc-frow__list {
+  list-style: none;
+  margin: var(--bc-5) 0 0;
+  padding: 0;
+  display: grid;
+  gap: 11px;
+}
+.bc-frow__list li {
+  display: flex;
+  gap: 10px;
+  font-size: var(--bc-fs-sm);
+  color: var(--bc-text-muted);
+  line-height: 1.5;
+}
+.bc-frow__list li svg { flex: none; margin-top: 2px; }
+
+.bc-frow__foot { margin-top: var(--bc-5); }
+
+@media (max-width: 880px) {
+  .bc-frow { grid-template-columns: 1fr; gap: var(--bc-5); }
+  .bc-frow--flip .bc-frow__media { order: 0; }
+}
+
+/* reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .bc *, .bc *::before, .bc *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+}

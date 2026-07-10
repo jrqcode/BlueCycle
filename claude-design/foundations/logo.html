@@ -1,0 +1,58 @@
+<!-- @dsCard group="Foundations" name="Logo & mark" subtitle="Clear space, on-light / on-dark, the ring" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueCycle — Logo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/ds.css">
+<style>
+  .doc { padding: clamp(28px,4vw,56px); }
+  .head { max-width: 620px; margin-bottom: var(--bc-6); }
+  .head .bc-eyebrow { margin-bottom: var(--bc-3); }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: var(--bc-4); }
+  .box { border:1px solid var(--bc-border); border-radius: var(--bc-r-lg); padding: var(--bc-7); display:grid; place-items:center; min-height:180px; }
+  .box--light { background: var(--bc-surface); }
+  .box--dark { background: var(--bc-ink); }
+  .box img { height: 40px; }
+  .cap { font-family:var(--bc-font-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--bc-text-muted); margin-top:12px; }
+  .marks { display:flex; gap: var(--bc-5); align-items:center; margin-top: var(--bc-5); flex-wrap:wrap; }
+  .mark { text-align:center; }
+  .mark .ring { width:72px; height:72px; margin:0 auto 10px; }
+  @media (max-width:700px){ .grid{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body class="bc">
+<div class="doc">
+  <div class="head">
+    <span class="bc-eyebrow">Foundations / Logo</span>
+    <h2 class="bc-h2">One mark, two grounds</h2>
+    <p class="bc-lead bc-muted" style="margin-top:12px;">The open ring is the whole story — a cycle that never quite closes until the loop does its work. Keep clear space of at least the height of the "B" on every side.</p>
+  </div>
+  <div class="grid">
+    <div>
+      <div class="box box--light"><img src="../assets/logo/logo-horizontal-blue.svg" alt="BlueCycle Technologies logo, indigo on light"></div>
+      <div class="cap">Primary · indigo on light</div>
+    </div>
+    <div>
+      <div class="box box--dark"><img src="../assets/logo/logo-horizontal-white.svg" alt="BlueCycle Technologies logo, white on dark"></div>
+      <div class="cap">Reversed · white on ink</div>
+    </div>
+  </div>
+  <div class="marks">
+    <div class="mark">
+      <div class="ring"><img src="../assets/logo/favicon-blue.png" alt="Ring mark" style="height:72px;"></div>
+      <div class="cap">Ring mark · favicon</div>
+    </div>
+    <div class="mark">
+      <div class="ring"><img src="../assets/logo/checkmark.svg" alt="Brand checkmark" style="height:72px;"></div>
+      <div class="cap">Checkmark · bullet glyph</div>
+    </div>
+    <p class="bc-sm bc-muted" style="max-width:320px; margin:0;">The ring appears again as section markers, focus arcs, and the concentric background texture — one geometry, used throughout.</p>
+  </div>
+</div>
+</body>
+</html>

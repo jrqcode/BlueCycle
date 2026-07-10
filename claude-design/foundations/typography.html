@@ -1,0 +1,70 @@
+<!-- @dsCard group="Foundations" name="Typography" subtitle="Archivo Expanded / IBM Plex Sans / IBM Plex Mono" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueCycle — Typography</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/ds.css">
+<style>
+  .doc { padding: clamp(28px, 4vw, 56px); }
+  .head { max-width: 660px; margin-bottom: var(--bc-7); }
+  .head .bc-eyebrow { margin-bottom: var(--bc-3); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--bc-7); align-items: start; }
+  .roles { display: grid; gap: var(--bc-4); }
+  .role { border: 1px solid var(--bc-border); border-radius: var(--bc-r); padding: var(--bc-4) var(--bc-5); background: var(--bc-surface); }
+  .role .tag { font-family: var(--bc-font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--bc-text-muted); display:flex; justify-content:space-between; margin-bottom: 10px; }
+  .role .tag b { color: var(--bc-indigo); font-weight:600; }
+  .ladder > * { margin: 0 0 6px; }
+  .scale { display:grid; gap: var(--bc-3); }
+  .scale-row { display:flex; align-items:baseline; gap: var(--bc-4); border-bottom:1px solid var(--bc-border); padding-bottom: var(--bc-3); }
+  .scale-row .k { font-family: var(--bc-font-mono); font-size:11px; color:var(--bc-text-muted); width: 92px; flex:none; letter-spacing:.06em; }
+  .scale-row .s { line-height:1.1; letter-spacing:-.02em; font-family:var(--bc-font-display); color:var(--bc-ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  @media (max-width: 860px){ .grid{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body class="bc">
+<div class="doc">
+  <div class="head">
+    <span class="bc-eyebrow">Foundations / Type</span>
+    <h2 class="bc-h2">Engineered, legible, measured</h2>
+    <p class="bc-lead bc-muted" style="margin-top:12px;">Archivo Expanded gives headlines an infrastructural weight — wide, planted, confident. IBM Plex Sans keeps body copy clear for technical readers, and IBM Plex Mono is the "measurement" voice for labels and data.</p>
+  </div>
+
+  <div class="grid">
+    <div>
+      <div class="bc-eyebrow bc-eyebrow--plain" style="margin-bottom:16px;">Three roles</div>
+      <div class="roles">
+        <div class="role">
+          <div class="tag"><span>Display</span><b>Archivo Expanded · 800</b></div>
+          <div class="bc-display" style="font-size:clamp(2.4rem,5vw,3.4rem);">Close the loop</div>
+        </div>
+        <div class="role">
+          <div class="tag"><span>Body</span><b>IBM Plex Sans · 400/600</b></div>
+          <p class="bc-body" style="margin:0;">We remove dissolved nitrogen and phosphorus at the source, cultivating beneficial algae to <b>intercept nutrients</b> before they trigger harmful blooms — then transform the biomass into renewable value.</p>
+        </div>
+        <div class="role">
+          <div class="tag"><span>Data / Label</span><b>IBM Plex Mono · 500</b></div>
+          <div style="font-family:var(--bc-font-mono); font-size:14px; color:var(--bc-indigo); letter-spacing:.02em;">N&nbsp;−92%&nbsp;&nbsp;·&nbsp;&nbsp;P&nbsp;−87%&nbsp;&nbsp;·&nbsp;&nbsp;TSS&nbsp;&lt;&nbsp;5&nbsp;mg/L</div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="bc-eyebrow bc-eyebrow--plain" style="margin-bottom:16px;">Scale</div>
+      <div class="scale">
+        <div class="scale-row"><span class="k">Display</span><span class="s" style="font-family:var(--bc-font-wide); font-weight:800; font-size:34px;">Aa</span><span class="bc-sm bc-muted">clamp 3–6rem</span></div>
+        <div class="scale-row"><span class="k">H1</span><span class="s" style="font-weight:700; font-size:30px;">Restoring balance</span></div>
+        <div class="scale-row"><span class="k">H2</span><span class="s" style="font-weight:700; font-size:25px;">Our technologies</span></div>
+        <div class="scale-row"><span class="k">H3</span><span class="s" style="font-weight:600; font-size:20px;">Upstream capture</span></div>
+        <div class="scale-row"><span class="k">Lead</span><span class="s" style="font-family:var(--bc-font-body); font-weight:400; font-size:18px; letter-spacing:0;">Modular by design</span></div>
+        <div class="scale-row" style="border:none;"><span class="k">Body / Sm</span><span class="s" style="font-family:var(--bc-font-body); font-weight:400; font-size:16px; letter-spacing:0;">Field-proven delivery</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

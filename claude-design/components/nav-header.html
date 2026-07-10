@@ -1,0 +1,53 @@
+<!-- @dsCard group="Components" name="Header / nav" subtitle="Logo, technology menu, Get started" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueCycle — Header</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/ds.css">
+<style>
+  .doc { padding: 20px; background: var(--bc-mist); }
+  .nav { background: rgba(255,255,255,.85); backdrop-filter: blur(10px); border:1px solid var(--bc-border); border-radius: var(--bc-r-pill); padding: 10px 12px 10px 22px; display:flex; align-items:center; justify-content:space-between; gap: var(--bc-5); box-shadow: var(--bc-shadow-1); max-width: var(--bc-maxw); margin-inline:auto; }
+  .nav__logo img { height: 30px; display:block; }
+  .nav__links { display:flex; align-items:center; gap: var(--bc-2); }
+  .nav__links a { font-size:14px; font-weight:500; color:var(--bc-text); text-decoration:none; padding:9px 14px; border-radius:var(--bc-r-pill); transition: background var(--bc-dur-1) var(--bc-ease), color var(--bc-dur-1) var(--bc-ease); }
+  .nav__links a:hover { background: var(--bc-mist); color:var(--bc-indigo); }
+  .nav__links a.has:after { content:"›"; margin-left:6px; color:var(--bc-text-muted); display:inline-block; transform:rotate(90deg); font-size:12px; }
+  .nav__right { display:flex; align-items:center; gap:12px; }
+  .nav__menu { display:none; align-items:center; justify-content:center; width:40px; height:40px; border-radius:var(--bc-r-pill); border:1.5px solid var(--bc-line); background:transparent; color:var(--bc-indigo); cursor:pointer; transition: background var(--bc-dur-1) var(--bc-ease); }
+  .nav__menu:hover { background: var(--bc-mist); }
+  .nav__menu:focus-visible { outline:3px solid var(--bc-focus); outline-offset:2px; }
+  .note { max-width:var(--bc-maxw); margin:16px auto 0; }
+  @media (max-width:900px){
+    .nav__links{ display:none; }
+    .nav__menu{ display:inline-flex; }
+    .nav{ padding:8px 10px 8px 16px; }
+    .nav__logo img{ height:26px; }
+  }
+</style>
+</head>
+<body class="bc">
+<div class="doc">
+  <nav class="nav">
+    <a class="nav__logo" href="#" aria-label="BlueCycle Technologies home"><img src="../assets/logo/logo-horizontal-blue.svg" alt="BlueCycle Technologies"></a>
+    <div class="nav__links">
+      <a href="#">The Challenges</a>
+      <a class="has" href="#">Our Technologies</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="nav__right">
+      <a class="bc-btn bc-btn--sm" href="#">Get started</a>
+      <button class="nav__menu" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 4.5h14M2 9h14M2 13.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </nav>
+  <p class="note bc-sm bc-muted">Floating pill header on a translucent surface. On scroll it stays pinned; on mobile the links collapse behind a menu and the logo + Get started remain.</p>
+</div>
+</body>
+</html>

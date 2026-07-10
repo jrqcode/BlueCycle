@@ -1,0 +1,50 @@
+<!-- @dsCard group="Components" name="Stats & metrics" subtitle="The mono 'measurement' voice for proof points" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueCycle — Stats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/ds.css">
+<style>
+  .doc { padding: clamp(28px,4vw,56px); }
+  .head { max-width: 620px; margin-bottom: var(--bc-6); }
+  .head .bc-eyebrow { margin-bottom: var(--bc-3); }
+  .band { background: var(--bc-ink); border-radius: var(--bc-r-lg); padding: clamp(28px,4vw,44px); position:relative; overflow:hidden; }
+  .band .bc-rings { --rx: 92%; --ry: 20%; opacity:.6; }
+  .stats { position:relative; display:grid; grid-template-columns: repeat(4,1fr); gap: var(--bc-5); }
+  .stat { border-left:2px solid rgba(35,196,224,.5); padding-left: var(--bc-4); }
+  .stat .n { font-family:var(--bc-font-wide); font-weight:800; font-size: clamp(2rem,3.4vw,2.9rem); color:#fff; line-height:1; letter-spacing:-.03em; }
+  .stat .n small { font-size:.5em; color:var(--bc-aqua); font-weight:700; margin-left:2px; }
+  .stat .l { font-family:var(--bc-font-mono); font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:#AEB5DC; margin-top:10px; line-height:1.4; }
+  .inline { margin-top: var(--bc-6); display:flex; flex-wrap:wrap; gap:10px; }
+  @media (max-width:820px){ .stats{ grid-template-columns:repeat(2,1fr); gap:var(--bc-6);} }
+</style>
+</head>
+<body class="bc">
+<div class="doc">
+  <div class="head">
+    <span class="bc-eyebrow">Components / Stats</span>
+    <h2 class="bc-h2">Numbers do the convincing</h2>
+    <p class="bc-lead bc-muted" style="margin-top:12px;">Agencies buy proof. Big figures set in Archivo Expanded, units and labels in mono — the same measurement voice used for lab data.</p>
+  </div>
+  <div class="band">
+    <div class="bc-rings"></div>
+    <div class="stats">
+      <div class="stat"><div class="n">92<small>%</small></div><div class="l">Dissolved N removed, upstream</div></div>
+      <div class="stat"><div class="n">50<small>+</small></div><div class="l">Combined years of delivery</div></div>
+      <div class="stat"><div class="n">14</div><div class="l">Agency &amp; research partners</div></div>
+      <div class="stat"><div class="n">360<small>°</small></div><div class="l">Waste-to-value conversion</div></div>
+    </div>
+    <div class="inline">
+      <span class="bc-tag" style="background:rgba(255,255,255,.06); color:var(--bc-aqua); border-color:rgba(35,196,224,.3);"><span class="bc-dot"></span>N −92%</span>
+      <span class="bc-tag" style="background:rgba(255,255,255,.06); color:var(--bc-aqua); border-color:rgba(35,196,224,.3);"><span class="bc-dot"></span>P −87%</span>
+      <span class="bc-tag" style="background:rgba(255,255,255,.06); color:var(--bc-aqua); border-color:rgba(35,196,224,.3);"><span class="bc-dot"></span>TSS &lt; 5 mg/L</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

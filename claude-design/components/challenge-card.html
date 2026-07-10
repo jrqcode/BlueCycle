@@ -1,0 +1,56 @@
+<!-- @dsCard group="Components" name="Challenge cards" subtitle="Problem framing with branded icon set" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueCycle — Challenge cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/ds.css">
+<style>
+  .doc { padding: clamp(28px,4vw,56px); }
+  .head { max-width: 640px; margin-bottom: var(--bc-6); }
+  .head .bc-eyebrow { margin-bottom: var(--bc-3); }
+  .grid { display:grid; grid-template-columns: repeat(3,1fr); gap: var(--bc-4); }
+  .ch { padding: var(--bc-5); display:flex; flex-direction:column; gap:14px; transition: border-color var(--bc-dur-2) var(--bc-ease), box-shadow var(--bc-dur-2) var(--bc-ease), transform var(--bc-dur-2) var(--bc-ease); }
+  .ch:hover { border-color: var(--bc-indigo); box-shadow: var(--bc-shadow-2); transform: translateY(-2px); }
+  .ch__ic { width:64px; height:64px; }
+  .ch__ic img { width:100%; height:100%; }
+  .ch h3 { font-size:1.2rem; }
+  .ch p { font-size:14px; color:var(--bc-text-muted); margin:0; line-height:1.5; }
+  .ch__no { font-family:var(--bc-font-mono); font-size:12px; color:var(--bc-aqua-deep); letter-spacing:.1em; }
+  @media (max-width:900px){ .grid{ grid-template-columns:1fr; max-width:420px; } }
+</style>
+</head>
+<body class="bc">
+<div class="doc">
+  <div class="head">
+    <span class="bc-eyebrow">Components / Challenge card</span>
+    <h2 class="bc-h2">Naming the problem, plainly</h2>
+    <p class="bc-lead bc-muted" style="margin-top:12px;">Built on BlueCycle's own line-icon set. Numbered because the six challenges compound in sequence — each makes the next harder to solve.</p>
+  </div>
+  <div class="grid">
+    <article class="bc-card ch">
+      <div class="ch__no">01</div>
+      <div class="ch__ic"><img src="../assets/icons/nutrient-overload.svg" alt=""></div>
+      <h3 class="bc-h3">Nutrient Overload</h3>
+      <p>Excess nitrogen and phosphorus accumulate in waterways, triggering blooms that conventional methods can't resolve.</p>
+    </article>
+    <article class="bc-card ch">
+      <div class="ch__no">02</div>
+      <div class="ch__ic"><img src="../assets/icons/harmful-algal-blooms.svg" alt=""></div>
+      <h3 class="bc-h3">Harmful Algal Blooms</h3>
+      <p>No longer rare events — a growing reality affecting public health, local economies, and the ecosystems communities rely on.</p>
+    </article>
+    <article class="bc-card ch">
+      <div class="ch__no">03</div>
+      <div class="ch__ic"><img src="../assets/icons/legacy-sediment-pollution.svg" alt=""></div>
+      <h3 class="bc-h3">Legacy Sediment</h3>
+      <p>Nutrients stored in lake sediments keep fuelling blooms for decades — even after external sources are cut.</p>
+    </article>
+  </div>
+</div>
+</body>
+</html>
