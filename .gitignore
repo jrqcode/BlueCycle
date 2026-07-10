@@ -3,6 +3,8 @@
 
 # Vercel
 .vercel/
+.env*.local
+.env
 
 # Playwright scratch output
 **/.playwright-cli/
