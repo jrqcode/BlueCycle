@@ -5,14 +5,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BlueCycle Technologies — Nature-Based Blue Economy Solutions</title>
 <meta name="description" content="Nature-based solutions that intercept water pollution, recover nutrients, and transform organic waste into renewable energy — building a cleaner, more resilient blue economy.">
+<link rel="canonical" href="https://bluecycle.vercel.app/">
+<meta name="theme-color" content="#1E22AA">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlueCycle Technologies">
+<meta property="og:title" content="BlueCycle Technologies — Nature-Based Blue Economy Solutions">
+<meta property="og:description" content="Nature-based solutions that intercept water pollution, recover nutrients, and transform organic waste into renewable energy — building a cleaner, more resilient blue economy.">
+<meta property="og:url" content="https://bluecycle.vercel.app/">
+<meta property="og:image" content="https://bluecycle.vercel.app/assets/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="BlueCycle Technologies — Nature-Based Blue Economy Solutions">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo/favicon-blue.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="css/ds.css">
 <link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "BlueCycle Technologies",
+  "url": "https://bluecycle.vercel.app/",
+  "logo": "https://bluecycle.vercel.app/assets/logo/logo-horizontal-blue.svg",
+  "image": "https://bluecycle.vercel.app/assets/og-share.jpg",
+  "description": "Nature-based solutions that intercept water pollution, recover nutrients, and transform organic waste into renewable energy — building a cleaner, more resilient blue economy.",
+  "email": "info@bluecycle.org",
+  "slogan": "Restoring nature's balance.",
+  "founder": [
+    { "@type": "Person", "name": "Daniel J. Levy", "jobTitle": "Co-Founder & President", "email": "dan@bluecycle.org" },
+    { "@type": "Person", "name": "Tammy Karst-Riddoch", "jobTitle": "Co-Founder & Chief Science Officer", "email": "tammy@bluecycle.org" }
+  ],
+  "knowsAbout": ["Harmful algal bloom mitigation", "Nutrient pollution", "Hydrothermal liquefaction", "Algae harvesting", "Water quality restoration", "Biosolids management"]
+}
+</script>
 </head>
 <body class="bc">
+
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="hdr">
   <nav class="nav" aria-label="Primary">
@@ -37,6 +69,8 @@
     <a href="#contact">Contact Us</a>
   </div>
 </header>
+
+<main id="main">
 
 <!-- ============ Hero ============ -->
 <section class="hero">
@@ -296,17 +330,17 @@
       <div class="field">
         <label>Full name <span class="req">*</span></label>
         <div class="two">
-          <input class="ctrl" type="text" autocomplete="given-name" placeholder="First" aria-label="First name">
-          <input class="ctrl" type="text" autocomplete="family-name" placeholder="Last" aria-label="Last name">
+          <input class="ctrl" type="text" name="first_name" autocomplete="given-name" placeholder="First" aria-label="First name" required>
+          <input class="ctrl" type="text" name="last_name" autocomplete="family-name" placeholder="Last" aria-label="Last name" required>
         </div>
       </div>
       <div class="field">
         <label for="em">Email <span class="req">*</span></label>
-        <input id="em" class="ctrl" type="email" autocomplete="email" placeholder="you@agency.gov">
+        <input id="em" class="ctrl" type="email" name="email" autocomplete="email" placeholder="you@agency.gov" required>
       </div>
       <div class="field">
         <label for="tech">Which technology interests you most? <span class="req">*</span></label>
-        <select id="tech" class="ctrl">
+        <select id="tech" class="ctrl" name="technology">
           <option>All technologies</option>
           <option>Algae Cultivation — HAB-PREVENT™</option>
           <option>Algae Harvesting — HFT™</option>
@@ -315,12 +349,15 @@
       </div>
       <div class="field">
         <label for="msg">Tell us about your water solution needs <span class="req">*</span></label>
-        <textarea id="msg" class="ctrl" placeholder="A lake, a canal, a biosolids constraint…"></textarea>
+        <textarea id="msg" class="ctrl" name="message" placeholder="A lake, a canal, a biosolids constraint…" required></textarea>
       </div>
+      <p class="form-status" role="status" aria-live="polite" hidden></p>
       <button class="bc-btn bc-btn--lg" type="submit" style="width:100%;">Get started</button>
     </form>
   </div>
 </section>
+
+</main>
 
 <!-- ============ Footer ============ -->
 <footer class="ft">
