@@ -1,0 +1,7 @@
+{
+  "projectId": "f14296b4-c2be-4291-a821-1ccdf7b3602b",
+  "projectName": "BlueCycle Design System",
+  "shape": "handauthored",
+  "sourceDir": "claude-design",
+  "notes": "Hand-authored HTML/CSS design system, off-script for the converter. The project layout mirrors claude-design/ 1:1 (README.md, shared/ds.css, components/*.html, foundations/*.html, assets/**). Components are @dsCard-marked HTML using utility classes from shared/ds.css; there is no JS build, Storybook, or React bundle. The Claude Design app generates _ds_bundle.js and _ds_manifest.json itself from the @dsCard HTML. Sync pushes the repo's authored files and preserves non-repo files (scraps/, _ds_bundle.js, _ds_manifest.json, _adherence.oxlintrc.json) — no deletes."
+}
