@@ -77,6 +77,46 @@
     requestAnimationFrame(tick);
   }
 
+  /* ---- Contact form — validate, then hand off to the visitor's mail client ---- */
+  const form = document.querySelector('.form-card');
+  if (form) {
+    const status = form.querySelector('.form-status');
+    const say = (msg, ok) => {
+      if (!status) return;
+      status.textContent = msg;
+      status.hidden = false;
+      status.className = 'form-status ' + (ok ? 'form-status--ok' : 'form-status--err');
+    };
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      let firstBad = null;
+      form.querySelectorAll('.ctrl[required]').forEach(el => {
+        const bad = !el.value.trim() || (el.type === 'email' && !el.checkValidity());
+        el.setAttribute('aria-invalid', bad);
+        if (bad && !firstBad) firstBad = el;
+      });
+      if (firstBad) {
+        say('Please fill in the highlighted fields so we know how to reach you.', false);
+        firstBad.focus();
+        return;
+      }
+      const v = n => (form.elements[n]?.value || '').trim();
+      const subject = `Website inquiry — ${v('technology')}`;
+      const body = [
+        `Name: ${v('first_name')} ${v('last_name')}`,
+        `Email: ${v('email')}`,
+        `Interested in: ${v('technology')}`,
+        '',
+        v('message'),
+      ].join('\n');
+      location.href = 'mailto:info@bluecycle.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      say('Opening your email app with your message addressed to info@bluecycle.org — just press send.', true);
+    });
+    form.addEventListener('input', e => {
+      if (e.target.matches('.ctrl[aria-invalid="true"]') && e.target.value.trim()) e.target.setAttribute('aria-invalid', 'false');
+    });
+  }
+
   /* ---- Before/after wipe ---- */
   document.querySelectorAll('.ba').forEach(ba => {
     const range = ba.querySelector('.ba__range');

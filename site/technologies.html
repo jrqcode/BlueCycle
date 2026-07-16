@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Technologies — BlueCycle Technologies</title>
 <meta name="description" content="BlueCycle integrates prevention, mitigation, and transformation into a unified system that restores ecosystems, reduces nutrient pollution, and converts waste into renewable value.">
+<link rel="canonical" href="https://bluecycle.vercel.app/technologies.html">
+<meta name="theme-color" content="#1E22AA">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlueCycle Technologies">
+<meta property="og:title" content="Our Technologies">
+<meta property="og:description" content="BlueCycle integrates prevention, mitigation, and transformation into a unified system that restores ecosystems, reduces nutrient pollution, and converts waste into renewable value.">
+<meta property="og:url" content="https://bluecycle.vercel.app/technologies.html">
+<meta property="og:image" content="https://bluecycle.vercel.app/assets/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="BlueCycle Technologies — Nature-Based Blue Economy Solutions">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo/favicon-blue.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +25,8 @@
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body class="bc">
+
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="hdr">
   <nav class="nav" aria-label="Primary">
@@ -37,6 +51,8 @@
     <a href="#contact">Contact Us</a>
   </div>
 </header>
+
+<main id="main">
 
 <!-- ============ Page hero ============ -->
 <section class="phero phero--indexed">
@@ -264,17 +280,17 @@
       <div class="field">
         <label>Full name <span class="req">*</span></label>
         <div class="two">
-          <input class="ctrl" type="text" autocomplete="given-name" placeholder="First" aria-label="First name">
-          <input class="ctrl" type="text" autocomplete="family-name" placeholder="Last" aria-label="Last name">
+          <input class="ctrl" type="text" name="first_name" autocomplete="given-name" placeholder="First" aria-label="First name" required>
+          <input class="ctrl" type="text" name="last_name" autocomplete="family-name" placeholder="Last" aria-label="Last name" required>
         </div>
       </div>
       <div class="field">
         <label for="em">Email <span class="req">*</span></label>
-        <input id="em" class="ctrl" type="email" autocomplete="email" placeholder="you@agency.gov">
+        <input id="em" class="ctrl" type="email" name="email" autocomplete="email" placeholder="you@agency.gov" required>
       </div>
       <div class="field">
         <label for="tech">Which technology interests you most? <span class="req">*</span></label>
-        <select id="tech" class="ctrl">
+        <select id="tech" class="ctrl" name="technology">
           <option>All technologies</option>
           <option>Algae Cultivation — HAB-PREVENT™</option>
           <option>Algae Harvesting — HFT™</option>
@@ -283,12 +299,15 @@
       </div>
       <div class="field">
         <label for="msg">Tell us about your water solution needs <span class="req">*</span></label>
-        <textarea id="msg" class="ctrl" placeholder="A lake, a canal, a biosolids constraint…"></textarea>
+        <textarea id="msg" class="ctrl" name="message" placeholder="A lake, a canal, a biosolids constraint…" required></textarea>
       </div>
+      <p class="form-status" role="status" aria-live="polite" hidden></p>
       <button class="bc-btn bc-btn--lg" type="submit" style="width:100%;">Get started</button>
     </form>
   </div>
 </section>
+
+</main>
 
 <!-- ============ Footer ============ -->
 <footer class="ft">
